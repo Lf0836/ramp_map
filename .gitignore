@@ -217,6 +217,23 @@ tempCodeRunnerFile.py
 # Marimo
 marimo/_static/
 marimo/_lsp/
+
+# Большие файлы датасета (фото весят много)
+dataset/*.jpg
+dataset/*.png
+dataset/*.mp4
+
+# Модели Ollama (весят гигабайты)
+models/
+*.gguf
+
+# Логи
+*.log
+
+# Временные файлы
+*.tmp
+.DS_Store
+Thumbs.db
 __marimo__/
 
 # Streamlit
