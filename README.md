@@ -19,7 +19,7 @@
 - **Бэкенд:** Python + FastAPI
 - **База данных:** PostgreSQL + PostGIS
 - **Карта:** MapLibre GL JS + OpenStreetMap
-- **Фронтенд:** PWA / Telegram Mini App
+- **Фронтенд:** Website
 
 ## Критерии оценки
 
